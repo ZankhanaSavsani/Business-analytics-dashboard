@@ -1,0 +1,202 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap");
+
+html,
+body,
+#root,
+.app {
+  height: 100%;
+  width: 100%;
+  font-family: "Inter", sans-serif;
+  background: linear-gradient(135deg, #fff0f5 0%, #faf5ff 100%);
+  color: #000000;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #faf5ff;
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e1c3ff;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ffb4cd;
+}
+
+/* Global animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes gradientFlow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Apply animations to main content */
+.app {
+  animation: fadeIn 0.5s ease-out;
+  background: linear-gradient(-45deg, #fff0f5, #faf5ff, #f5ebff, #ffe1eb);
+  background-size: 400% 400%;
+  animation: gradientFlow 15s ease infinite;
+}
+
+/* Typography styles */
+h1, h2, h3, h4, h5, h6 {
+  color: #000000;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+p, span, div {
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+/* Add hover effects to interactive elements */
+button, 
+a, 
+[role="button"] {
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  color: #000000;
+  font-weight: 600;
+}
+
+button:hover, 
+a:hover, 
+[role="button"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Add smooth transitions to all elements */
+* {
+  transition: background-color 0.3s ease, 
+              color 0.3s ease, 
+              border-color 0.3s ease, 
+              box-shadow 0.3s ease,
+              transform 0.3s ease;
+}
+
+/* Card hover effects */
+.MuiCard-root,
+.MuiPaper-root {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.7) !important;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #000000;
+}
+
+.MuiCard-root:hover,
+.MuiPaper-root:hover {
+  background: rgba(255, 255, 255, 0.9) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+/* Text selection */
+::selection {
+  background: #ffb4cd;
+  color: #000000;
+}
+
+/* Dark mode text adjustments */
+[data-theme="dark"] {
+  color: #ffffff;
+}
+
+[data-theme="dark"] h1,
+[data-theme="dark"] h2,
+[data-theme="dark"] h3,
+[data-theme="dark"] h4,
+[data-theme="dark"] h5,
+[data-theme="dark"] h6 {
+  color: #ffffff;
+}
+
+[data-theme="dark"] p,
+[data-theme="dark"] span,
+[data-theme="dark"] div {
+  color: #ffffff;
+}
+
+[data-theme="dark"] button,
+[data-theme="dark"] a,
+[data-theme="dark"] [role="button"] {
+  color: #ffffff;
+}
+
+/* Additional text contrast improvements */
+.MuiTypography-root {
+  color: #000000 !important;
+}
+
+.MuiDataGrid-cell {
+  color: #000000 !important;
+}
+
+.MuiDataGrid-columnHeaders {
+  color: #000000 !important;
+}
+
+.MuiTableHead-root {
+  color: #000000 !important;
+}
+
+.MuiTableCell-root {
+  color: #000000 !important;
+}
+
+/* Ensure all text is visible in light mode */
+[data-theme="light"] * {
+  color: #000000 !important;
+}
+
+/* Ensure proper contrast for secondary text */
+.MuiTypography-colorTextSecondary {
+  color: #1a1a1a !important;
+}
+
+/* Ensure proper contrast for disabled text */
+.Mui-disabled {
+  color: #666666 !important;
+}
